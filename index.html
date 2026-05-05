@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Trần Nguyễn Minh Phước</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #34495e;
+            --bg-light: #f4f7f6;
+            --text-dark: #333;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            padding: 20px;
+        }
+
+        .cv-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            display: flex;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        /* Cột bên trái (Sidebar) */
+        .sidebar {
+            width: 35%;
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 40px 30px;
+        }
+
+        .sidebar h2 {
+            border-bottom: 2px solid #fff;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+        }
+
+        .contact-info p, .skill-list li {
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            list-style: none;
+        }
+
+        /* Cột bên phải (Main Content) */
+        .main-content {
+            width: 65%;
+            padding: 40px;
+        }
+
+        .header {
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            text-transform: uppercase;
+        }
+
+        .header h3 {
+            font-weight: 300;
+            color: #7f8c8d;
+        }
+
+        section { margin-bottom: 30px; }
+
+        h2.section-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .project-item, .edu-item { margin-bottom: 15px; }
+
+        .item-title { font-weight: bold; color: #000; }
+        .item-sub { font-style: italic; color: #666; font-size: 0.9rem; }
+
+        @media (max-width: 768px) {
+            .cv-container { flex-direction: column; }
+            .sidebar, .main-content { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <!-- Cột phụ bên trái -->
+    <aside class="sidebar">
+        <h2>Liên hệ</h2>
+        <div class="contact-info">
+            <p>SĐT: 0903896757</p>
+            <p>Email: minhphuoc2805@gmail.com</p>
+            <p>Khu vực: TP. Hồ Chí Minh</p>
+        </div>
+
+        <br>
+        <h2>Kỹ năng</h2>
+        <ul class="skill-list">
+            <li>Lập trình: Java, Python, C</li>
+            <li>Công cụ: VS Code</li>
+            <li>Tiếng Anh: IELTS 5.5</li>
+            <li>Kỹ năng mềm: Làm việc nhóm, Tư duy logic</li>
+        </ul>
+    </aside>
+
+    <!-- Cột chính bên phải -->
+    <main class="main-content">
+        <header class="header">
+            <h1>Trần Nguyễn Minh Phước</h1>
+            <h3>Thực tập sinh Lập trình viên</h3>
+        </header>
+
+        <section>
+            <h2 class="section-title">Mục tiêu nghề nghiệp</h2>
+            <p>Sinh viên CNTT đầy nhiệt huyết, mong muốn áp dụng kỹ năng lập trình vào thực tế. Định hướng phát triển sâu trong mảng <b>Lập trình phần mềm và Game</b>.</p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Học vấn</h2>
+            <div class="edu-item">
+                <p class="item-title">Đại học Tôn Đức Thắng</p>
+                <p class="item-sub">Chuyên ngành Công nghệ Thông tin</p>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Dự án tiêu biểu</h2>
+            <div class="project-item">
+                <p class="item-title">Hệ thống giao tiếp nội bộ (IPC)</p>
+                <p>Xây dựng cơ chế truyền tin giữa các tiến trình bằng C qua Pipes và Message Queues.</p>
+            </div>
+            <div class="project-item">
+                <p class="item-title">Ứng dụng quản lý & Xử lý dữ liệu</p>
+                <p>Thực hiện các thuật toán tối ưu hóa dữ liệu bằng Java và Python.</p>
+            </div>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>
